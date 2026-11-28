@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm King Alfonze Mangundayao (Personal Acc :D) 👋</h1>
+<h1 align="center">Hi there, I'm King Alfonze Mangundayao (This is my Personal Account :D) 👋</h1>
 
 <div align="center">
   <img height="180" src="https://i.giphy.com/bhoRGJHLkcNUz7aKSn.gif" alt="GIF"/>
