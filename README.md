@@ -8,7 +8,7 @@
 🔭 I’m currently working on something (js keeping myself busy and tryna learn something new)<br>
 🌱 I’m currently learning ...<br>
 💬 Ask me about... i don't know... anything?<br>
-🎵 A Couple Minutes<br>
+🎵 ...<br>
 ⚡ Fun fact: guess what...
 
 
