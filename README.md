@@ -1,8 +1,6 @@
 <h1 align="center">Hi there, I'm King Alfonze Mangundayao!👋</h1>
 
-<div align="center">
-  <img height="180" src="https://i.giphy.com/bhoRGJHLkcNUz7aKSn.gif" alt="GIF"/>
-</div>
+
 
 # 💫 About Me:
 🔭 I’m currently working on something (js keeping myself busy and tryna' learn something new)<br>
