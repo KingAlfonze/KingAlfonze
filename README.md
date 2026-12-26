@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm King Alfonze Mangundayao!👋</h1> 
+<h1 align="center">Hi there, I'm King Alfonze Mangundayao (Personal Acc :D) 👋</h1>
 
 <div align="center">
   <img height="180" src="https://i.giphy.com/bhoRGJHLkcNUz7aKSn.gif" alt="GIF"/>
@@ -7,8 +7,8 @@
 # 💫 About Me:
 🔭 I’m currently working on something (js keeping myself busy and tryna' learn something new)<br>
 🌱 I’m currently learning ...<br>
-💬 Ask me about...<br>
-🎵 ...<br>
+💬 Ask me about... i don't know... anything?<br>
+🎵 A Couple Minutes<br>
 ⚡ Fun fact: guess what...
 
 
